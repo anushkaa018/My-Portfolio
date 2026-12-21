@@ -1,0 +1,52 @@
+{
+  "environment": {
+    "image": "environment/studio-panorama.png",
+    "width": 2172,
+    "height": 724,
+    "surfaces": {
+      "collectionMonitor": { "x": 550, "y": 420, "width": 91, "height": 62 },
+      "cleaningMonitor": { "x": 765, "y": 412, "width": 123, "height": 70 },
+      "analysisMonitor": { "x": 1109, "y": 415, "width": 113, "height": 66 },
+      "evidenceBoard": { "x": 1009, "y": 287, "width": 292, "height": 169 },
+      "dashboardScreen": { "x": 1356, "y": 284, "width": 315, "height": 172 },
+      "projectShelf": { "x": 1772, "y": 300, "width": 120, "height": 70 }
+    },
+    "catWaypoints": [
+      { "section": "intro", "x": 135, "y": 507, "pose": "sit" },
+      { "section": "collection", "x": 475, "y": 507, "pose": "walk" },
+      { "section": "cleaning", "x": 820, "y": 507, "pose": "walk" },
+      { "section": "analysis", "x": 1040, "y": 507, "pose": "sit" },
+      { "section": "visualization", "x": 1510, "y": 507, "pose": "sit" },
+      { "section": "projects", "x": 1780, "y": 371, "pose": "tap" },
+      { "section": "contact", "x": 2040, "y": 507, "pose": "sleep" }
+    ]
+  },
+  "cat": {
+    "frameSize": { "width": 512, "height": 512 },
+    "reference": "cat/cat-reference.png",
+    "walking": [
+      "cat/frames/walk-01.png",
+      "cat/frames/walk-02.png",
+      "cat/frames/walk-03.png",
+      "cat/frames/walk-04.png"
+    ],
+    "jumping": [
+      "cat/frames/crouch.png",
+      "cat/frames/airborne.png",
+      "cat/frames/land.png"
+    ],
+    "idle": "cat/frames/sit.png",
+    "tap": "cat/frames/tap.png",
+    "sleep": "cat/frames/sleep.png"
+  },
+  "portrait": "analyst/character/portrait.png",
+  "analyst": {
+    "standing": "analyst/character/standing-front.png",
+    "standingThreeQuarter": "analyst/character/standing-three-quarter.png",
+    "presenting": "analyst/character/presenting.png",
+    "seated": "analyst/character/seated-working.png",
+    "seatedBlink": "analyst/character/seated-blink.png",
+    "seatedGlance": "analyst/character/seated-glance.png"
+  },
+  "caseFile": "props/case-file.png"
+}

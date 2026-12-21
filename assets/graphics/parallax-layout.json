@@ -1,0 +1,51 @@
+{
+  "size": { "width": 2172, "height": 724 },
+  "layers": {
+    "wall": { "depth": 0.48, "asset": "environment/layers/wall-window.png" },
+    "floor": { "depth": 1.04, "asset": "environment/layers/wood-floor.png" },
+    "furniture": { "depth": 1 },
+    "foreground": { "depth": 1.15 }
+  },
+  "items": [
+    { "asset": "furniture/filing-cabinet.png", "x": 410, "y": 333, "width": 115, "height": 187, "layer": "furniture" },
+    { "asset": "decor/shelf.png", "x": 650, "y": 278, "width": 220, "height": 66, "layer": "furniture" },
+    { "asset": "decor/books.png", "x": 672, "y": 225, "width": 84, "height": 56, "layer": "furniture" },
+    { "asset": "furniture/evidence-board.png", "x": 1020, "y": 210, "width": 315, "height": 206, "layer": "furniture" },
+    { "asset": "furniture/dashboard-display.png", "x": 1380, "y": 226, "width": 340, "height": 195, "layer": "furniture" },
+    { "asset": "decor/shelf.png", "x": 1740, "y": 325, "width": 254, "height": 77, "layer": "furniture" },
+    { "asset": "decor/binders.png", "x": 1770, "y": 226, "width": 120, "height": 107, "layer": "furniture" },
+    { "asset": "decor/flowers.png", "x": 1900, "y": 242, "width": 76, "height": 88, "layer": "furniture" },
+    { "asset": "furniture/desk.png", "x": 100, "y": 480, "width": 340, "height": 172, "layer": "furniture" },
+    { "asset": "furniture/desk.png", "x": 425, "y": 480, "width": 340, "height": 172, "layer": "furniture" },
+    { "asset": "furniture/desk.png", "x": 750, "y": 480, "width": 340, "height": 172, "layer": "furniture" },
+    { "asset": "furniture/desk.png", "x": 1075, "y": 480, "width": 340, "height": 172, "layer": "furniture" },
+    { "asset": "furniture/desk.png", "x": 1400, "y": 480, "width": 340, "height": 172, "layer": "furniture" },
+    { "asset": "furniture/desk.png", "x": 1725, "y": 480, "width": 340, "height": 172, "layer": "furniture" },
+    { "asset": "furniture/monitor.png", "x": 220, "y": 365, "width": 151, "height": 120, "layer": "furniture" },
+    { "asset": "furniture/monitor.png", "x": 555, "y": 352, "width": 166, "height": 132, "layer": "furniture" },
+    { "asset": "furniture/monitor.png", "x": 845, "y": 341, "width": 182, "height": 144, "layer": "furniture" },
+    { "asset": "furniture/monitor.png", "x": 1160, "y": 368, "width": 148, "height": 117, "layer": "furniture" },
+    { "asset": "decor/brass-lamp.png", "x": 120, "y": 397, "width": 87, "height": 88, "layer": "furniture" },
+    { "asset": "decor/coffee-cup.png", "x": 378, "y": 454, "width": 43, "height": 33, "layer": "furniture" },
+    { "asset": "decor/books.png", "x": 755, "y": 445, "width": 66, "height": 44, "layer": "furniture" },
+    { "asset": "decor/flowers.png", "x": 975, "y": 426, "width": 54, "height": 63, "layer": "furniture" },
+    { "asset": "decor/books.png", "x": 1336, "y": 447, "width": 65, "height": 43, "layer": "furniture" },
+    { "asset": "decor/coffee-cup.png", "x": 1530, "y": 453, "width": 44, "height": 34, "layer": "furniture" },
+    { "asset": "props/case-file.png", "x": 1840, "y": 441, "width": 69, "height": 46, "layer": "furniture" },
+    { "asset": "decor/brass-lamp.png", "x": 1972, "y": 395, "width": 90, "height": 91, "layer": "furniture" },
+    { "asset": "furniture/chair.png", "x": 220, "y": 498, "width": 119, "height": 155, "layer": "foreground" },
+    { "asset": "furniture/chair.png", "x": 610, "y": 498, "width": 119, "height": 155, "layer": "foreground" },
+    { "asset": "furniture/chair.png", "x": 895, "y": 498, "width": 119, "height": 155, "layer": "foreground" },
+    { "asset": "furniture/chair.png", "x": 1216, "y": 498, "width": 119, "height": 155, "layer": "foreground" },
+    { "asset": "furniture/chair.png", "x": 1500, "y": 498, "width": 119, "height": 155, "layer": "foreground" },
+    { "asset": "furniture/chair.png", "x": 1875, "y": 498, "width": 119, "height": 155, "layer": "foreground" }
+  ],
+  "plants": [
+    { "type": "palm", "pot": "rose", "x": 60, "bottom": 699, "foliageWidth": 215, "foliageHeight": 193, "potWidth": 82, "potHeight": 103, "pivot": 0.95, "layer": "foreground", "swaySeconds": 5.8 },
+    { "type": "monstera", "pot": "sage", "x": 447, "bottom": 334, "foliageWidth": 123, "foliageHeight": 120, "potWidth": 61, "potHeight": 55, "pivot": 0.95, "layer": "furniture", "swaySeconds": 6.5 },
+    { "type": "pothos", "pot": "cream", "x": 827, "bottom": 282, "foliageWidth": 115, "foliageHeight": 92, "potWidth": 46, "potHeight": 39, "pivot": 0.72, "layer": "furniture", "swaySeconds": 5.4 },
+    { "type": "monstera", "pot": "cream", "x": 1057, "bottom": 485, "foliageWidth": 86, "foliageHeight": 83, "potWidth": 43, "potHeight": 37, "pivot": 0.95, "layer": "furniture", "swaySeconds": 7.2 },
+    { "type": "pothos", "pot": "sage", "x": 1735, "bottom": 329, "foliageWidth": 122, "foliageHeight": 98, "potWidth": 49, "potHeight": 44, "pivot": 0.72, "layer": "furniture", "swaySeconds": 6.2 },
+    { "type": "palm", "pot": "rose", "x": 2080, "bottom": 687, "foliageWidth": 205, "foliageHeight": 184, "potWidth": 85, "potHeight": 106, "pivot": 0.95, "layer": "foreground", "swaySeconds": 7.5 }
+  ]
+}
